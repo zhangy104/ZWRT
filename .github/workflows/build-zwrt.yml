@@ -82,11 +82,11 @@ jobs:
         working-directory: zwrt
         run: |
           # 【方式 A】追加第三方插件源到 feeds.conf.default（按需取消注释并替换为目标仓库）：
-          # echo "src-git extra https://github.com/<owner>/<repo>.git" >> feeds.conf.default
+          echo "src-git extra https://github.com/huladabang/luci-theme-maofan.git" >> feeds.conf.default
 
           # 【方式 B】直接克隆单个第三方插件仓库到 package/custom/：
           # mkdir -p package/custom
-          # git clone --depth=1 https://github.com/<owner>/<plugin-repo>.git package/custom/<plugin-repo>
+          # git clone --depth=1 https://github.com/huladabang/luci-theme-maofan.git package/custom/<plugin-repo>
           true
 
       - name: Update & install feeds
